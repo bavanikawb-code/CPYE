@@ -11,7 +11,15 @@
     initStatRings();
     initLightbox();
     initHomeSlideshow();
+    initWhatsAppMessage();
   });
+
+  function initWhatsAppMessage() {
+    var message = encodeURIComponent("Hello CPYE, I would like to be a volunteer.");
+    document.querySelectorAll(".whatsapp-float").forEach(function (link) {
+      link.href = "https://wa.me/94758507463?text=" + message;
+    });
+  }
 
   /* Navbar gains a solid background + shadow after scrolling past the hero */
   function initNavbarScroll() {
