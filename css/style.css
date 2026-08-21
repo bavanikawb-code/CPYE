@@ -492,12 +492,13 @@ p{ margin: 0 0 1em; }
   .hero-visual{
     order: 2;
     min-height: 220px;
-    margin-top: 4px;
+    margin-top: 18px;
   }
   .hero-figure{
     width: min(290px, 78vw);
     aspect-ratio: 1.35 / 1;
     border-radius: 18px;
+    box-shadow: none;
   }
   .hero-figure-img{
     border-radius: 18px;
