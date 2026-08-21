@@ -1503,7 +1503,7 @@ p{ margin: 0 0 1em; }
   .hero-stats div span{ font-size: 0.5rem; }
   .hero-copy{ order: 0; }
   .hero-visual{ order: 1; min-height: 220px; margin-top: 4px; }
-  .hero-figure{ width: min(340px, 92vw); }
+  .hero-figure{ width: min(340px, 75vw); }
   .hero-figure-caption{ font-size: 0.68rem; padding: 8px 12px; }
   .btn-row{ gap: 10px; }
   .btn-row .btn{ flex: 1 1 100%; }
