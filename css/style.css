@@ -496,11 +496,18 @@ p{ margin: 0 0 1em; }
     margin-top: 4px;
   }
   .hero-figure{
-    width: min(260px, 72vw);
+    width: min(290px, 78vw);
+    aspect-ratio: 1.35 / 1;
+    border-radius: 18px;
+  }
+  .hero-figure-img,
+  .hero-figure::before{
+    border-radius: 18px;
   }
   .hero-figure-caption{
     font-size: 0.68rem;
     padding: 8px 12px;
+    bottom: -10px;
   }
   .hero-stats{
     display: grid;
