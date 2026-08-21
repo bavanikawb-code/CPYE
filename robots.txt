@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cpye-website/
+
+Sitemap: https://cpye.org/sitemap.xml

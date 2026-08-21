@@ -208,13 +208,13 @@ p{ margin: 0 0 1em; }
   display: flex;
   align-items: center;
   z-index: 1000;
-  background: rgba(251, 248, 242, 0.88);
+  background: var(--color-bg);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
   transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, height 0.3s ease;
 }
 .navbar.is-scrolled{
-  background: rgba(251, 248, 242, 0.98);
+  background: var(--color-bg);
   border-bottom-color: var(--color-border);
   box-shadow: var(--shadow-sm);
   height: 70px;
@@ -489,6 +489,7 @@ p{ margin: 0 0 1em; }
 .reason-card .icon-wrap svg{ width: 26px; height: 26px; }
 .reason-card h3{ font-size: 1.12rem; margin-bottom: 8px; }
 .reason-card p{ color: var(--color-text-muted); font-size: 0.96rem; margin: 0; }
+.mission-vision-grid .reason-card p{ text-align: justify; }
 
 /* ==========================================================================
    Impact / stats
@@ -615,6 +616,7 @@ p{ margin: 0 0 1em; }
 .cta-band h2{ color: #fff; font-size: clamp(1.8rem, 3vw, 2.4rem); }
 .cta-band p{ color: #CBD9E6; max-width: 60ch; margin-left: auto; margin-right: auto; }
 .cta-band .btn-row{ justify-content: center; margin-top: 26px; }
+.cta-band--contact .btn-row{ margin-top: 12px; }
 
 /* ==========================================================================
    Core values
@@ -876,6 +878,8 @@ p{ margin: 0 0 1em; }
 }
 .project-feature.reverse .project-feature-gallery{ order: 2; }
 .project-feature-text .eyebrow{ margin-bottom: 10px; }
+.project-block .project-feature-text p,
+.project-block .project-feature-text blockquote{ text-align: justify; }
 .project-feature-text blockquote{
   margin: 22px 0 0;
   padding: 18px 22px;
